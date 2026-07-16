@@ -4,6 +4,7 @@ body{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    overflow-x: hidden;
 }
 .header
 {
@@ -184,6 +185,11 @@ background-color: lightpink;
 }
 .cartsection{
     justify-content: space-between;
+    overflow-x: hidden;
+    margin-right: 0;
+    justify-content: space-around;
+    gap:px;
+
 }
 
 .cart
@@ -195,39 +201,39 @@ background-color: lightpink;
 
 .cart1
 { display: flex;
-padding: 10px;
+padding: 5px;
 justify-content: space-between;
-gap: 20px;
+gap: 5px;
 
 }
 
 .photoo img{
-    width: 120px;
+    width: 100px;
     height: 120px;
     
 }
 .cart2
 { display: flex;
 margin-top: 5px;
-padding: 10px;
+padding: px;
 justify-content: space-between;
-gap: 20px;
+gap: 5px;
 
 
 }
 
 .cart3
 { display: flex;
-padding: 10px;
+padding:0px;
 justify-content: space-between;
-gap: 20px;
+gap: 5px;
 
 }
 
 .cart4
 { display: flex;
-padding: 10px;
-justify-content: space-between;
+padding: 0px;
+
 
 
 }
@@ -235,7 +241,7 @@ justify-content: space-between;
 .cartsection
 {
     display: flex;
-    justify-content: space-around;
+    
 }
 .cartsection h3{
     font-size: 11px;
